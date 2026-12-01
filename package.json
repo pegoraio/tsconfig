@@ -21,7 +21,8 @@
   },
   "keywords": [
     "tsconfig",
-    "typescript"
+    "typescript",
+    "pegora"
   ],
   "license": "Apache-2.0"
 }
